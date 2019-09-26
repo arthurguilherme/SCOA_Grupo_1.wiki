@@ -13,10 +13,10 @@
 *  [Casos de Uso](https://github.com/arthurguilherme/SCOA_Grupo_1/wiki/Casos-de-Uso)
 * * [Diagramas de Caso de Uso](https://github.com/arthurguilherme/SCOA_Grupo_1/wiki/Diagramas-de-Caso-e-Uso)
 
-* [Diagramas de Classes](https://github.com/arthurguilherme/SCOA_Grupo_1/wiki/Diagrama-de-Classes)
+* [Diagramas de Classes](https://github.com/arthurguilherme/SCOA_Grupo_1/wiki/Diagramas-de-Classes)
 
-* [Diagramas de Sequência](https://github.com/arthurguilherme/SCOA_Grupo_1/wiki/Diagrama-de-Sequ%C3%AAncia)
+* [Diagramas de Sequência](https://github.com/arthurguilherme/SCOA_Grupo_1/wiki/Diagramas-de-Sequ%C3%AAncia)
 
-* [Diagramas de Atividades](https://github.com/arthurguilherme/SCOA_Grupo_1/wiki/Diagrama-de-Atividades)
+* [Diagramas de Atividades](https://github.com/arthurguilherme/SCOA_Grupo_1/wiki/Diagramas-de-Atividades)
 
 * [Banco de Dados](https://github.com/arthurguilherme/SCOA_Grupo_1/wiki/Banco-de-Dados)
