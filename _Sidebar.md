@@ -19,4 +19,4 @@
 
 * [Diagramas de Atividades](https://github.com/arthurguilherme/SCOA_Grupo_1/wiki/Diagramas-de-Atividades)
 
-* [Banco de Dados](https://github.com/arthurguilherme/SCOA_Grupo_1/wiki/Banco-de-Dados)
+* [Banco de Dados](https://github.com/arthurguilherme/SCOA_Grupo_1/wiki/Diagrama-do-Banco-de-Dados)
