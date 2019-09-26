@@ -1,1 +1,53 @@
-//
+Por convenção e para facilitar a identificação dos casos de uso junto aos atores e contextos, a referência é feita de acordo com o esquema abaixo:
+
+[sigla de subseção | identificação do ator | numeração]
+
+Os atores são identificados pelas primeiras três letras do seu nome.
+
+RF USU01 | Descrição
+---------|---------------
+Nome	|Login de pessoa
+Ator	|Aluno, professor, coordenador, administrativo
+Pré-condições	|Nenhuma
+Fluxo Normal	| 1. Na tela inicial, a pessoa informa seu login e senha. 2. O login e senha são aceitos e o programa irá para a tela principal.
+Fluxos alternativos	| 1. O usuário entra com login ou senha incorretos. 2. O sistema alerta ao usuário que o login ou a senha estão incorretos 3. A pessoa deve inserir seu login e senha novamente
+	
+RF ADM01 | Descrição
+---------|---------------
+Nome	|Cadastro de aluno
+Ator	|Administrativo
+Pré-condições	|1. O funcionário deve estar logado.
+Fluxo Normal	|1. Na tela inicial, o funcionário escolhe a opção de cadastro de aluno 2. Entra com todos o dados cadastrais: CPF, RG, nome, curso. 3. O aluno é cadastrado no sistema com sucesso.
+Fluxos alternativos|	1. Os dados cadastrais fornecidos são inválidos ou incompletos. 2. O sistema alerta quais dados são inválidos ou estão faltando. 3. O funcionário deverá entrar com novos dados
+	
+RF ADM02 | Descrição
+---------|---------------
+Nome|	Cadastro de professor
+Ator|	Administrativo
+Pré-condições|	1. O funcionário deve estar logado.
+Fluxo Normal|	1. Na tela inicial, o funcionário escolhe a opção de cadastro de professor 2. Entra com todos o dados cadastrais: CPF, RG, nome. 3. O professor é cadastrado no sistema com sucesso.
+Fluxos alternativos|	1. Os dados cadastrais fornecidos são inválidos ou incompletos 2. O sistema alerta quais dados são inválidos ou estão faltando 3. O funcionário deverá entrar com novos dados
+	
+RF ADM03 | Descrição
+---------|---------------
+Nome|	Cadastro de sala
+Ator|	Administrativo
+Pré-condições|	1. O funcionário deve estar logado.
+Fluxo Normal|	1. Na tela inicial, o funcionário escolhe a opção de cadastro de sala. 2. Entra com todos o dados cadastrais: código da sala, campus e instituto. 3. A sala é cadastrado no sistema com sucesso.
+Fluxos alternativos|	1. Os dados cadastrais fornecidos são inválidos ou incompletos 2. O sistema alerta quais dados são inválidos ou estão faltando 3. O funcionário deverá entrar com novos dados
+	
+RF ADM04 | Descrição
+---------|---------------
+Nome|	Cadastro de turma
+Ator|	Administrativo
+Pré-condições|	1. O funcionário deve estar logado.
+Fluxo Normal|	1. Na tela inicial, o funcionário escolhe a opção de cadastro de turma. 2. Entra a disciplina da turma e os horários desejados. 3. O sistema mostra uma relação de salas no campus do curso do qual a disciplina faz parte. Amostra as salas disponíveis em cada horário fornecido. 4. O usuário seleciona salas dessa lista, confirma a escolha e confirma o cadastro. 5. A turma é cadastrada no sistema com sucesso.
+Fluxos alternativos|	1. Os dados cadastrais fornecidos são inválidos ou incompletos. 2. O sistema alerta quais dados são inválidos ou estão faltando. 3. O funcionário deverá entrar com novos dados. 4. Não há salas disponíveis para todos os horários escolhidos. 5. O sistema abre caixa de diálogo informando que não há horários para esses horários, listando-os. 6. O usuário escolhe horários novos ou encerra a operação.
+	
+RF ALU01 | Descrição
+---------|---------------
+Nome|	Realização de pedido de inscrição em disciplinas
+Ator|	Aluno
+Pré-condições|	1. O aluno deve estar logado. 2. O período de inscrição em disciplinas deve estar em andamento.
+Fluxo Normal|	1. Na tela principal do sistema, o usuário escolhe a opção de inscrição em disciplinas. 1. Uma relação de disciplinas disponíveis,  inicialmente com as disciplinas do curso do aluno, é exibida. 2. Uma relação de disciplinas escolhidas, inicialmente com aquelas nas quais o aluno já está inscrito, é exibida 3. Opções para busca de disciplinas por código, nome, curso, período e horário são fornecidas. 4. Ao ordenar a busca, a relação de disciplinas é alterada para condizer com os critérios da busca. 5. O usuário clica no botão ‘Inscrever-se’ ao lado da disciplina desejada na lista, o que acrescenta a disciplina à lista de disciplinas escolhidas. 6. O usuário clica em ‘confirmar’ 7. O usuário é notificado de que os pedidos foram feitos com sucesso. 8. A interface pára de exibir a relação de disciplinas disponíveis.
+Fluxos alternativos|	Nenhum
