@@ -54,8 +54,25 @@ Fluxos alternativos|	Nenhum
 
 RF ALU02 | Descrição
 ---------|---------------
-Nome|	Realização de pedido de trancamento em disciplinas
+Nome|	Realização de pedido de trancamento de disciplinas
 Ator|	Aluno
 Pré-condições|	1. O aluno deve estar logado. 2. O período de trancamento de disciplinas deve estar em andamento.
 Fluxo Normal|	1. Na tela principal do sistema, o usuário escolhe a opção de trancamento de disciplinas. 2. Uma relação de disciplinas em que o aluno está inscrito é exibida 3. O aluno clica a disciplina que deseja realizar o pedido de trancamento. 4. O aluno é apresentado com uma janela de confirmação 5. O aluno clica em 'Confirmar Pedido' 6. O aluno é notificado se o pedido foi realizado com sucesso. 7. O aluno é retornado para a tela com a relação de disciplinas que o aluno está inscrito para poder realizar outro pedido de trancamento caso deseje.
 Fluxos alternativos| 5. O aluno clica em 'Cancelar Pedido' 6. O aluno é retornado para a tela com a relação de disciplinas que o aluno está inscrito para poder realizar um pedido de trancamento em outra disciplina caso deseje.
+
+
+RF PRO01 | Descrição
+---------|---------------
+Nome|	Lançamento de Notas
+Ator|	Professor
+Pré-condições|	1. O professor deve estar logado. 2. O professor deve estar lecionando alguma turma.
+Fluxo Normal|	1. Na tela principal do sistema, o professor escolhe a opção de gerenciar turma. 2. Uma lista de turmas que o professor está lecionando no período atual é exibida 3. O professor seleciona a turma que deseja lançar notas. 4. Uma relação com os alunos matriculados na turma é exibida, com opções para lançamento de nota e frequência para cada um. 5. O professor seleciona a opção de lançamento de nota de um aluno específico e insere um valor. 6. O professor clica em 'Confirmar Alterações' para atualizar a relação dos alunos de sua turma com os novos dados inseridos.
+Fluxos alternativos|	Nenhum
+
+RF PRO02 | Descrição
+---------|---------------
+Nome|	Lançamento de Frequência
+Ator|	Professor
+Pré-condições|	1. O professor deve estar logado. 2. O professor deve estar lecionando alguma turma.
+Fluxo Normal|	1. Na tela principal do sistema, o professor escolhe a opção de gerenciar turma. 2. Uma lista de turmas que o professor está lecionando no período atual é exibida 3. O professor seleciona a turma que deseja lançar frequência. 4. Uma relação com os alunos matriculados na turma é exibida, com opções para lançamento de nota e frequência para cada um. 5. O professor seleciona a opção de lançamento de frequência de um aluno específico e insere um valor. 6. O professor clica em 'Confirmar Alterações' para atualizar a relação dos alunos de sua turma com os novos dados inseridos.
+Fluxos alternativos|	Nenhum
