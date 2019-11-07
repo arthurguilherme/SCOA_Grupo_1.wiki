@@ -49,5 +49,13 @@ RF ALU01 | Descrição
 Nome|	Realização de pedido de inscrição em disciplinas
 Ator|	Aluno
 Pré-condições|	1. O aluno deve estar logado. 2. O período de inscrição em disciplinas deve estar em andamento.
-Fluxo Normal|	1. Na tela principal do sistema, o usuário escolhe a opção de inscrição em disciplinas. 1. Uma relação de disciplinas disponíveis,  inicialmente com as disciplinas do curso do aluno, é exibida. 2. Uma relação de disciplinas escolhidas, inicialmente com aquelas nas quais o aluno já está inscrito, é exibida 3. Opções para busca de disciplinas por código, nome, curso, período e horário são fornecidas. 4. Ao ordenar a busca, a relação de disciplinas é alterada para condizer com os critérios da busca. 5. O usuário clica no botão ‘Inscrever-se’ ao lado da disciplina desejada na lista, o que acrescenta a disciplina à lista de disciplinas escolhidas. 6. O usuário clica em ‘confirmar’ 7. O usuário é notificado de que os pedidos foram feitos com sucesso. 8. A interface pára de exibir a relação de disciplinas disponíveis.
+Fluxo Normal|	1. Na tela principal do sistema, o usuário escolhe a opção de inscrição em disciplinas. 2. Uma relação de disciplinas escolhidas, inicialmente com aquelas nas quais o aluno já está inscrito, é exibida 3. Opções para busca de disciplinas por código, nome, curso, período e horário são fornecidas. 4. Ao ordenar a busca, a relação de disciplinas é alterada para condizer com os critérios da busca. 5. O usuário clica no botão ‘Inscrever-se’ ao lado da disciplina desejada na lista, o que acrescenta a disciplina à lista de disciplinas escolhidas. 6. O usuário clica em ‘confirmar’ 7. O usuário é notificado de que os pedidos foram feitos com sucesso. 8. A interface pára de exibir a relação de disciplinas disponíveis.
 Fluxos alternativos|	Nenhum
+
+RF ALU02 | Descrição
+---------|---------------
+Nome|	Realização de pedido de trancamento em disciplinas
+Ator|	Aluno
+Pré-condições|	1. O aluno deve estar logado. 2. O período de trancamento de disciplinas deve estar em andamento.
+Fluxo Normal|	1. Na tela principal do sistema, o usuário escolhe a opção de trancamento de disciplinas. 2. Uma relação de disciplinas em que o aluno está inscrito é exibida 3. O aluno clica a disciplina que deseja realizar o pedido de trancamento. 4. O aluno é apresentado com uma janela de confirmação 5. O aluno clica em 'Confirmar Pedido' 6. O aluno é notificado se o pedido foi realizado com sucesso. 7. O aluno é retornado para a tela com a relação de disciplinas que o aluno está inscrito para poder realizar outro pedido de trancamento caso deseje.
+Fluxos alternativos| 5. O aluno clica em 'Cancelar Pedido' 6. O aluno é retornado para a tela com a relação de disciplinas que o aluno está inscrito para poder realizar um pedido de trancamento em outra disciplina caso deseje.
